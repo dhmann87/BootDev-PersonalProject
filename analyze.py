@@ -1,9 +1,9 @@
 
-import getpass
 import math
 import re
 import sys
 from find_weakness import find_weaknesses
+from entropy import entropy
 
 def analyze(pw: str) -> tuple[int, str, list[str]]:
     """Return (score 0-100, verdict, weakness list) for a password."""
