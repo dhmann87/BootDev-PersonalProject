@@ -10,6 +10,7 @@ import getpass
 import math
 import re
 import sys
+from report import report
 
 def main() -> None:
     if len(sys.argv) > 1:
